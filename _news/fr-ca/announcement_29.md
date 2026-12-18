@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Ravi que notre travail théorique sur l’apprentissage multi-vues, ***Reciprocal Cyclic cAlibration of cross-view Prototypes***, ait été accepté à ***ICLR 2027***!
+Ravi que notre travail théorique sur l’apprentissage multi-vues, ***Reciprocal Cyclic cAlibration of cross-view Prototypes*** (***&#x52;eCAP***), ait été accepté à ***ICLR 2027***!

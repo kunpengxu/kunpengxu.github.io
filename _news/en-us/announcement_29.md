@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Excited that our theoretical work on multi-view learning, ***Reciprocal Cyclic cAlibration of cross-view Prototypes***, has been accepted to ***ICLR 2027***!
+Excited that our theoretical work on multi-view learning, ***Reciprocal Cyclic cAlibration of cross-view Prototypes*** (***&#x52;eCAP***), has been accepted to ***ICLR 2027***!
