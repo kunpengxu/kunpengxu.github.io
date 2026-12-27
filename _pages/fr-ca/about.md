@@ -3,8 +3,8 @@ page_id: about
 layout: about
 title: à propos
 permalink: /
-description: "Je m'appelle Kunpeng, futur chercheur postdoctoral à Polytechnique Montréal, travaillant avec la Prof. Soumaya Cherkaoui. Mes intérêts de recherche incluent l'analyse des séries temporelles, l'apprentissage par noyau et l'apprentissage de la représentation autonome."
-subtitle: "Polytechnique Montréal, Montréal, Canada <br> Mila - Quebec AI Institute, Montreal, Canada"
+description: "Je m’appelle Kunpeng et je suis chercheur postdoctoral à l’Université McGill. Mes travaux portent sur l’apprentissage automatique appliqué à la biologie computationnelle, en particulier sur l’apprentissage de représentations et l’IA de confiance."
+subtitle: "Université McGill, Montréal, Canada <br> Mila – Institut québécois d’intelligence artificielle, Montréal, Canada"
 profile:
   align: right
   image: prof_pic.jpg
@@ -12,8 +12,8 @@ profile:
   more_info: >
     <p>Kunpeng Xu (徐鲲鹏)</p>
     <p>Chercheur en IA</p>
-    <p>Postdoc @ PolyMtl</p>
-    <p>Doctorant @ UdeS (GPA:4.3/4.3)</p>
+    <p>Chercheur postdoctoral à l’Université McGill</p>
+    <p>Doctorat à l’UdeS (moyenne de 4,3/4,3)</p>
     <p>Courriel:kunpeng.xu@ieee.org</p>
 
 news: true # includes a list of news items
@@ -21,14 +21,10 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
+Bonjour ! Je m’appelle Kunpeng Xu et je suis chercheur postdoctoral à l’Université McGill. J’y travaille sur l’apprentissage automatique appliqué à la biologie computationnelle, en particulier sur l’apprentissage de représentations et l’IA de confiance. J’ai obtenu mon doctorat au laboratoire ProspectUs de l’Université de Sherbrooke, sous la direction du professeur Shengrui Wang. Mon goût pour l’élégance des principes mathématiques qui inspirent de nouveaux modèles d’apprentissage automatique a guidé mon parcours universitaire. Les démonstrations théoriques et la beauté des mathématiques me fascinent, et j’aime donner vie à ces idées en concevant des systèmes d’IA pour des applications concrètes.
 
+Mes recherches portent sur l’apprentissage de représentations à partir de données complexes, évolutives et multimodales. Je m’intéresse particulièrement à l’IA interprétable, à l’apprentissage automatique sur les graphes et aux applications de l’IA en santé (AI4healthcare) et en sciences (AI4science). Je développe des méthodes d’apprentissage automatique fondées sur des principes théoriques pour extraire des représentations robustes, transférables et interprétables à partir de séries temporelles, de graphes dynamiques et de systèmes multimodaux. Je combine la modélisation mathématique et la théorie de l’apprentissage automatique pour concevoir des systèmes intelligents dignes de confiance qui répondent à des besoins concrets en santé, en recherche scientifique et dans d’autres domaines à forte intensité de données.
 
-Bonjour ! Je m'appelle Kunpeng, un futur chercheur postdoctoral à Polytechnique Montréal, travaillant avec la Prof. Soumaya Cherkaoui. J’ai obtenu mon doctorat au *ProspectUs-Lab* de l'Université de Sherbrooke, où j’ai eu le privilège de travailler avec le Prof. Shengrui Wang depuis 2021. Mon parcours académique est motivé par une profonde appréciation des mathématiques et de leurs structures élégantes, qui alimentent ma passion pour la recherche. Je suis particulièrement fasciné par les dérivations théoriques et la beauté des concepts mathématiques.
+À long terme, je cherche à établir des principes généraux d’apprentissage de représentations qui permettent aux systèmes d’IA de comprendre des informations temporelles, relationnelles et multimodales complexes de façon fiable et interprétable. Je souhaite relier l’élégance des théories mathématiques à la pratique de l’apprentissage automatique pour concevoir des systèmes d’IA fiables, explicables et centrés sur l’humain. Mon objectif est de contribuer ainsi aux progrès de la santé, de la découverte scientifique et d’autres domaines à forte intensité de données.
 
-Mes intérêts de recherche incluent l’analyse des séries temporelles, l’apprentissage par noyau, l’apprentissage de la représentation autonome, la multi-omique unicellulaire et l’inférence des réseaux de régulation génique. Je me concentre sur la prévision, l’extraction de motifs, la dérive conceptuelle et l’interprétabilité des séries temporelles ; j’explore les liens théoriques entre l’apprentissage par noyau piloté par les données et les transformateurs ; et j’examine le regroupement par sous-espace et ses applications en intelligence artificielle. Je m’intéresse également à l’IA pour les sciences (AI4Science), en particulier à l’exploration des changements de régime dans les systèmes atmosphériques et océaniques en écologie environnementale, ainsi qu’aux transitions de phase en physique.
-
-En plus de mes travaux de doctorat, j'ai passé une année en tant que chercheur invité dans un institut de recherche sur la conduite autonome (UISEE), où je me suis concentré sur l'apprentissage par renforcement. Actuellement, nous collaborons avec une entreprise financière canadienne (Laplace Insights) pour explorer les changements de régime dans les séries temporelles des marchés financiers. En dehors de mes recherches, j'apprends le français pour mieux m'intégrer dans la communauté locale.
-
-[//]: # (**<a href='#'>Mise à jour.</a>** Je vais commencer **<span style="color:#b509ac">postdoctorale à Polytechnique Montréal</span>**. Mes recherches porteront sur l’apprentissage de représentation et l’IA explicable &#40;XAI&#41; pour les données de santé, ainsi que sur des domaines plus larges de l’apprentissage automatique, avec un fort accent sur les applications pratiques.)
-
-[//]: # (Je vais bientôt obtenir mon diplôme et je suis à la recherche de postes postdoctoraux ou à temps plein dans le domaine de l'apprentissage de la représentation/l'explicabilité de l'IA pour les séries temporelles et, plus généralement, en apprentissage automatique, avec une application pratique en vue.)
+🌟 **Je suis toujours heureux de collaborer avec des chercheurs, des étudiants et des partenaires de l’industrie pour concevoir des systèmes d’IA aux fondements théoriques solides, dignes de confiance et adaptés à un large éventail d’applications. N’hésitez pas à me contacter pour discuter d’idées de recherche, de possibilités de collaboration, de postes en recherche ou de projets interdisciplinaires.**
